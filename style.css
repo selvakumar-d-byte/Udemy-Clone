@@ -3,7 +3,6 @@
     margin: 0;
 }
 
-<!--Header-->
 .navbar{
     display: flex;
     border-bottom: solid black 1px;
@@ -113,7 +112,6 @@
     cursor: pointer;
 }
 
-<!--Home Page-->
 .home-page-image{
     position: relative;
     background-image: url(./images/home-page.png);
@@ -177,7 +175,6 @@
 }
 
 
-<!--Essential Section-->
 .essential-section{
     display: flex;
     flex-wrap: wrap;
@@ -231,7 +228,6 @@
 }
 
 
-<!--Trending Courses-->
 .trending {
     margin: 100px 25px 10px 25px;
 }
@@ -303,7 +299,6 @@
 }
 
 
-<!--Trending Topics-->
 .trending-topics{
     padding: 50px 20px;
     background-color:   rgb(245, 243, 243);
@@ -344,7 +339,6 @@
 }
 
 
-<!--Subscription Section-->
 .subscription{
     display: flex;
     flex-wrap: wrap;
@@ -407,7 +401,6 @@
 }
 
 
-<!--ReImagine Section-->
 .reimagine{
     margin: 70px 25px;
 }
@@ -467,7 +460,6 @@
 }
 
 
-<!--Learn AI Section-->
 .learn-ai{
     margin: 30px 25px;
 }
@@ -515,8 +507,6 @@
     margin: 10px 0;
 }
 
-
-<!--Fopter-->
 .footer{
     background-color: #202230;
     color: white;
